@@ -1,0 +1,143 @@
+/* Sabhi elements ka default margin aur padding remove kar rahe hain */
+* {
+    margin: 0;
+    padding: 0;
+
+    /* Width/height ke andar padding aur border ko include karta hai */
+    box-sizing: border-box;
+}
+
+
+/* Puri website ke body ko style kar rahe hain */
+body {
+    /* Text ka font set kar rahe hain */
+    font-family: Arial, sans-serif;
+
+    /* Body ka background color */
+    background:pink;
+}
+
+
+/* To-Do app ke main container ko style kar rahe hain */
+.container {
+    /* Container ki width 400px */
+    width: 500px;
+
+    /* Upar se 100px aur left-right automatically center */
+    margin: 200px auto;
+
+    /* Container ka background white */
+    background: white; 
+
+    /* Andar se 25px spacing */
+    padding: 25px;
+
+    /* Corners ko round kar rahe hain */
+    border-radius: 10px;
+
+    /* Container ke around shadow */
+    box-shadow: 0 0 10px rgb(80, 42, 42);
+}
+
+
+/* Heading ko style kar rahe hain */
+h1 {
+    /* Heading ko center mein kar rahe hain */
+    text-align: center;
+
+    /* Heading ke neeche 20px gap */
+    margin-bottom: 20px;
+}
+
+
+/* Input aur Add button ko ek line mein rakhne ke liye */
+.input-box {
+    /* Flexbox enable kar rahe hain */
+    display: flex;
+
+    /* Input aur button ke beech 10px gap */
+    gap: 10px;
+}
+
+
+/* Input box ko style kar rahe hain */
+input {
+    /* Available extra space input ko de rahe hain */
+    flex: 1;
+
+    /* Input ke andar 10px spacing */
+    padding: 10px;
+
+    /* Border set kar rahe hain */
+    border: 1px solid gray;
+
+    /* Input ke corners round */
+    border-radius: 5px;
+}
+
+
+/* Sabhi buttons ko style kar rahe hain */
+button {
+    /* Button ke andar spacing */
+    padding: 10px 15px;
+
+    /* Default border remove */
+    border: none;
+
+    /* Button ka background blue */
+    background: #007bff;
+
+    /* Button ke text ka color white */
+    color: goldenrod;
+
+    /* Button ke corners round */
+    border-radius: 5px;
+
+    /* Mouse le jaane par pointer/cursor dikhega */
+    cursor: progress;
+}
+
+
+/* Task ki unordered list ko style kar rahe hain */
+ul {
+    /* List ke default bullets remove */
+    list-style: none;
+
+    /* List ke upar 20px gap */
+    margin-top: 20px;
+}
+
+
+/* Har task ke <li> ko style kar rahe hain */
+li {
+    /* Flexbox enable */
+    display: flex;
+
+    /* Task left aur Delete button right mein */
+    justify-content: space-between;
+
+    /* Items ko vertically center kar rahe hain */
+    align-items: center;
+
+    /* Task ka background light gray */
+    background: #eee;
+
+    /* Andar se 10px spacing */
+    padding: 10px;
+
+    /* Har task ke neeche 10px gap */
+    margin-bottom: 10px;
+
+    /* Task ke corners round */
+    border-radius: 5px;
+}
+
+
+/* Sirf Delete button ko alag style kar rahe hain */
+.delete {
+    /* Delete button ka background red */
+    background: red;
+
+    /* Delete button ki padding */
+    padding: 5px 8px;
+}
